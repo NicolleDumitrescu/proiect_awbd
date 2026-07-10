@@ -65,7 +65,8 @@ Platforma oferă funcționalități pentru:
 
 # 📊 ER Diagram
 
-> *(Inserează aici diagrama ER realizată pentru proiect.)*
+<img width="1536" height="1024" alt="571003872-bb803050-a891-4b93-82f9-82f7cb1cd9c2" src="https://github.com/user-attachments/assets/015193a1-1740-4234-b50c-5d32cec276d8" />
+
 
 ---
 
