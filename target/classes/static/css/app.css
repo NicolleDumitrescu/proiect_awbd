@@ -1,0 +1,41 @@
+body {
+    background: #f6f8f5;
+    font-family: Arial, sans-serif;
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
+
+.hero {
+    background: linear-gradient(135deg, #198754, #20c997);
+    color: white;
+    border-radius: 24px;
+    padding: 70px 40px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.page-card,
+.table-card {
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.table-card {
+    padding: 24px;
+}
+
+.form-card {
+    max-width: 760px;
+    margin: auto;
+}
+
+.error-text {
+    color: #dc3545;
+    font-size: 0.9rem;
+}
+
+.action-btns {
+    white-space: nowrap;
+}
