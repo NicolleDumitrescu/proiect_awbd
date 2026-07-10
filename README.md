@@ -197,19 +197,7 @@ http://localhost:8080
 
 ---
 
-# 📷 Capturi de ecran
-
-Se recomandă adăugarea capturilor pentru:
-
-- Home
-- Login
-- Recipes
-- Categories
-- Ingredients
-- Meal Plans
-
----
 
 # 👨‍💻 Autor
 
-Proiect realizat în cadrul disciplinei **Advanced Web-Based Development**.
+Dumitrescu Nicolle-Alexandra
